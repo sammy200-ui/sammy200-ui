@@ -18,11 +18,11 @@ I watch anime and read manga more than I’d like to admit — you can find me o
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. Commented on [#6000](https://github.com/asyncapi/website/issues/6000#issuecomment-7885878220) in [asyncapi/website](https://github.com/asyncapi/website)
-2. Commented on [#5958](https://github.com/asyncapi/website/issues/5958#issuecomment-7457806157) in [asyncapi/website](https://github.com/asyncapi/website)
-3. Commented on [#5954](https://github.com/asyncapi/website/issues/5954#issuecomment-7457805459) in [asyncapi/website](https://github.com/asyncapi/website)
-4. Commented on [#5929](https://github.com/asyncapi/website/issues/5929#issuecomment-7457256320) in [asyncapi/website](https://github.com/asyncapi/website)
-5. Commented on [#5927](https://github.com/asyncapi/website/issues/5927#issuecomment-7457205533) in [asyncapi/website](https://github.com/asyncapi/website)
+1. Reviewed [#6001](undefined) in [asyncapi/website](https://github.com/asyncapi/website)
+2. Commented on PR [#6001](https://github.com/asyncapi/website/pull/6001#discussion_r5012131466) in [asyncapi/website](https://github.com/asyncapi/website)
+3. Commented on [#6000](https://github.com/asyncapi/website/issues/6000#issuecomment-7885878220) in [asyncapi/website](https://github.com/asyncapi/website)
+4. Commented on [#5958](https://github.com/asyncapi/website/issues/5958#issuecomment-7457806157) in [asyncapi/website](https://github.com/asyncapi/website)
+5. Commented on [#5954](https://github.com/asyncapi/website/issues/5954#issuecomment-7457805459) in [asyncapi/website](https://github.com/asyncapi/website)
 <!--END_SECTION:activity-->
 
 ---
